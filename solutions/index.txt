@@ -1,0 +1,6 @@
+solution-krylov.cpp     The lightly optimized Krylov/Berlekamp–Massey solution, TLE on n <= 50000
+solution-cassini.cpp    The first accepted solution (under the online judge, which is rather lax). the reconstruction part worth a revisit
+solution-polyring.cpp   Using polynomial-ring exponentiation, this is considered the "correct" solution at n <= 50000
+solution-polyring-avx2  The polyring solution, optimized with AVX2 NTT & Montgomery multiplication
+solution-pure.cpp       The O(n log n + n log k) solution, considered the best one without hardware optimizations
+solution-pure-avx2.cpp  The pure solution, with bit-sliced GF(3) powering in the reversed basis & the AVX2 NTT
